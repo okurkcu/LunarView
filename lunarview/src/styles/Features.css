@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Island+Moments&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+.features-section {
+  width: 100%;
+  background: #0a0f14;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  overflow: hidden;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 800px;
+}
+
+/* LEFT SIDE */
+
+.features-left {
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  backdrop-filter: blur(12px);
+  background: rgba(10, 15, 20, 0.8);
+  z-index: 10;
+}
+
+.section-label {
+  font-family: monospace;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #00f0ff;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.section-title {
+  font-size: 48px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 60px;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* FEATURE CARD */
+
+.feature-item {
+  border: 1px solid rgba(255,255,255,0.05);
+  background: rgba(255,255,255,0.02);
+  padding: 24px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.feature-item:hover {
+  background: rgba(255,255,255,0.05);
+  border-color: rgba(0,240,255,0.3);
+}
+
+.feature-content {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+/* ICON */
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(0,240,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.feature-icon span {
+  color: #00f0ff;
+  transition: color 0.3s ease;
+}
+
+.feature-item:hover .feature-icon {
+  background: #00f0ff;
+  box-shadow: 0 0 20px rgba(0,240,255,0.6);
+}
+
+.feature-item:hover .feature-icon span {
+  color: #0a0f14;
+}
+
+/* TEXT */
+
+.feature-title {
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.feature-description {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 6px;
+  max-width: 260px;
+  transition: opacity 0.3s ease;
+}
+
+.feature-item:hover .feature-description {
+  opacity: 0.85;
+}
+
+/* RIGHT SIDE */
+
+.features-right {
+  position: relative;
+  background: #05070a;
+  border-left: 1px solid rgba(255,255,255,0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* GRID BACKGROUND */
+
+.wireframe-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0,240,255,0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,240,255,0.1) 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity: 0.2;
+}
+
+/* CENTER CIRCLES */
+
+.wireframe-center {
+  position: relative;
+  width: 260px;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wireframe-circle {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.wireframe-circle.outer {
+  inset: 0;
+  border: 1px solid rgba(0,240,255,0.2);
+  animation: spin 10s linear infinite;
+}
+
+.wireframe-circle.inner {
+  inset: 16px;
+  border: 1px dashed rgba(0,240,255,0.4);
+  animation: spin-reverse 20s linear infinite;
+}
+
+.globe-icon {
+  font-size: 64px;
+  color: #00f0ff;
+  animation: pulse 2s infinite;
+}
+
+/* FOOTER TEXT */
+
+.render-mode {
+  position: absolute;
+  bottom: 32px;
+  left: 32px;
+  font-family: monospace;
+  font-size: 10px;
+  color: #00f0ff;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+/* ANIMATIONS */
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spin-reverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}

@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Island+Moments&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+/* SECTION */
+.motivation {
+  position: relative;
+  width: 100%;
+  min-height: 150vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* BACKGROUND */
+.motivation-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.motivation-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.4;
+  filter: grayscale(100%);
+  transition: all 0.7s ease;
+}
+
+.motivation-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    #050608,
+    rgba(5, 6, 8, 0.8),
+    transparent
+  );
+}
+
+/* CONTENT */
+.motivation-content {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 128px 32px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 80px;
+}
+
+@media (min-width: 1024px) {
+  .motivation-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.motivation-left {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* LABEL */
+.motivation-label {
+  font-family: monospace;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #00f0ff;
+}
+
+/* TITLE */
+.motivation-left h2 {
+  font-size: 60px;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 1;
+  color: #ffffff;
+}
+
+/* DESCRIPTION */
+.motivation-description {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.75;
+  color: rgba(200, 210, 220, 0.7);
+  max-width: 600px;
+}
+
+/* INFO CARD */
+.motivation-info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  max-width: 480px;
+}
+
+.info-icon {
+  color: #00f0ff;
+  filter: drop-shadow(0 0 10px rgba(0, 240, 255, 0.5));
+}
+
+.info-title {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.info-text {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  line-height: 1.6;
+  color: rgba(200, 210, 220, 0.4);
+}
+
+/* FOOTER */
+.motivation-footer {
+  position: absolute;
+  bottom: 48px;
+  left: 0;
+  right: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 32px 32px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-left {
+  display: flex;
+  gap: 80px;
+}
+
+.footer-label {
+  display: block;
+  font-family: monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  color: #00f0ff;
+}
+
+.footer-label.dim {
+  color: rgba(200, 210, 220, 0.3);
+}
+
+.footer-value {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.footer-value.uppercase {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
