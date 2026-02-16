@@ -1,10 +1,13 @@
 import React from 'react'
 import '../styles/Methodology.css'
+import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 const Methodology = () => {
+  const contentRef = useScrollAnimation()
+
   return (
     <section className="methodology" id="methodology">
-      <div className="methodology-grid">
+      <div className="methodology-grid scroll-animate" ref={contentRef}>
 
         {/* LEFT SIDE */}
         <div className="methodology-left">

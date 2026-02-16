@@ -1,8 +1,11 @@
 import React from 'react'
 import '../styles/Motivation.css'
 import MoonSurface from '../assets/moon_surface.png'
+import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 const Motivation = () => {
+  const contentRef = useScrollAnimation()
+
   return (
     <section className="motivation" id="motivation">
 
@@ -16,7 +19,7 @@ const Motivation = () => {
       </div>
 
       {/* Content */}
-      <div className="motivation-content">
+      <div className="motivation-content scroll-animate" ref={contentRef}>
 
         <div className="motivation-left">
 

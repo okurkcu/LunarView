@@ -1,7 +1,10 @@
 import React from 'react'
 import '../styles/Concept.css'
+import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 const Concept = () => {
+  const contentRef = useScrollAnimation()
+
   return (
     <section className="concept-section" id="concept">
       <div className="concept-container">
@@ -12,7 +15,7 @@ const Concept = () => {
         </div>
 
         {/* CONTENT */}
-        <div className="concept-content">
+        <div className="concept-content scroll-animate" ref={contentRef}>
           <div className="glass-wrapper">
             <div className="glass-shadow"></div>
 

@@ -1,10 +1,13 @@
 import React from 'react'
 import '../styles/Purpose.css'
+import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 const Purpose = () => {
+  const contentRef = useScrollAnimation()
+
   return (
     <section className="purpose-section" id="purpose">
-      <div className="purpose-container">
+      <div className="purpose-container scroll-animate" ref={contentRef}>
 
         <div className="purpose-header">
           <span className="purpose-label">03 // The Intent</span>

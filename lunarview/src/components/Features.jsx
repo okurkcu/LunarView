@@ -1,10 +1,13 @@
 import React from 'react'
 import '../styles/Features.css'
+import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 const Features = () => {
+  const contentRef = useScrollAnimation()
+
   return (
      <section className="features-section" id="features">
-      <div className="features-grid">
+      <div className="features-grid scroll-animate" ref={contentRef}>
 
         {/* LEFT SIDE */}
         <div className="features-left">
